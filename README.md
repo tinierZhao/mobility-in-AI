@@ -136,32 +136,6 @@ We split movers at the sample median of five distinct pre-move entities. In the 
 </p>
 <p align="center"><strong>Figure 3.</strong> Unadjusted means by pre-move distance and breadth of the mover's knowledge portfolio.</p>
 
-### 4. Scientific outcomes of subsequent papers
-
-We link papers to SciSciNet v2. We rank disruption scores across unique matched papers before linking the percentiles back to events. We measure novelty as the negative of the tenth-percentile atypicality z-score. A paper qualifies as a top-decile hit if it meets the citation threshold in any assigned level-1 field for its publication year.
-
-Each model includes one knowledge measure at a time. We adjust for event and paper characteristics, publication year, and primary field. The second specification adds pre-move distance. Standard errors are clustered by mobility event.
-
-<p align="center">
-  <img src="figures/fig5_paper_outcomes.png" width="950" alt="After adjusting for distance, new-to-both and imported shares have opposite associations with disruption. The dual-anchor share has small positive associations with novelty and top-decile citation status.">
-</p>
-<p align="center"><strong>Figure 5.</strong> Standardized coefficients and 95% confidence intervals. Blue diamonds include pre-move distance. One, two, and three stars indicate p &lt; 0.10, 0.05, and 0.01, respectively.</p>
-
-<details>
-<summary><strong>Table 5. Standardized associations after adjusting for pre-move distance</strong></summary>
-
-| Measure | Disruption percentile | Novelty | Top-decile citation status |
-|:---|---:|---:|---:|
-| New to both | 0.0471 (0.0030) | 0.0048 (0.0032) | 0.0000 (0.0026) |
-| Imported | −0.0278 (0.0029) | −0.0009 (0.0030) | −0.0001 (0.0025) |
-| Dual anchor | −0.0042 (0.0029) | 0.0107 (0.0027) | 0.0101 (0.0025) |
-| Move–paper records | 264,090 | 189,050 | 264,090 |
-| Unique papers | 220,541 | 156,142 | 220,541 |
-| Moves | 69,898 | 58,625 | 69,898 |
-
-*Note.* Each cell gives a coefficient from a separate model with its event-clustered standard error in parentheses. Both the focal measure and outcome are standardized within the outcome-specific sample. Coefficients for top-decile status are in standard deviation units. [Both specifications and confidence intervals](figures/source/paper_outcomes.csv).
-
-</details>
 
 ## Interpretation and limitations
 
