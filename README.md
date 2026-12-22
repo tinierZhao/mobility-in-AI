@@ -36,12 +36,6 @@ Three findings stand out.
 | 2018–2023 | 55,587 | 55,587 |
 | **All periods** | **77,044** | **76,418** |
 
-The earliest observed move is in 1982. Researchers can move in more than one period. The final row counts each researcher once across the entire sample. The earliest period contains few observations, so its rankings are particularly sensitive to individual moves.
-
-<p align="center">
-  <img src="figures/fig1_knowledge_portfolios.png" width="950" alt="Methods, tasks, and datasets in pre-move publications across four periods. Convolutional neural networks, object detection, and ImageNet lead their respective categories in 2018–2023.">
-</p>
-<p align="center"><strong>Figure 1.</strong> Knowledge in researchers’ pre-move publications. Each entity counts at most once per move. Bars show moves per 1,000 within each period.</p>
 
 ### Whose publications enter the analysis?
 
@@ -89,7 +83,7 @@ Across the five distance quintiles, the share of entities new to both sides rise
 <p align="center">
   <img src="figures/fig2_knowledge_distance.png" width="950" alt="Across increasing distance quintiles, the new-to-both share rises and both the imported and dual-anchor shares decline.">
 </p>
-<p align="center"><strong>Figure 2.</strong> Mean event-level shares by pre-move knowledge distance, from the closest quintile (Q1) to the most distant (Q5).</p>
+<p align="center"><strong>Figure 1.</strong> Mean event-level shares by pre-move knowledge distance, from the closest quintile (Q1) to the most distant (Q5).</p>
 
 **Table 3. Mean shares by distance quintile**
 
@@ -115,7 +109,7 @@ The event controls account for cross-country mobility and the scale of the publi
 <p align="center">
   <img src="figures/fig3_robustness.png" width="950" alt="Distance has a positive coefficient for new-to-both entities and negative coefficients for imported entities and dual-anchor papers in all six models.">
 </p>
-<p align="center"><strong>Figure 3.</strong> Distance coefficients and 95% confidence intervals across six specifications. Each panel has its own horizontal scale.</p>
+<p align="center"><strong>Figure 2.</strong> Distance coefficients and 95% confidence intervals across six specifications. Each panel has its own horizontal scale.</p>
 
 <details>
 <summary><strong>Table 4. Distance coefficients by model specification</strong></summary>
@@ -140,7 +134,7 @@ We split movers at the sample median of five distinct pre-move entities. In the 
 <p align="center">
   <img src="figures/fig4_knowledge_breadth.png" width="950" alt="The gap in dual-anchor paper shares between higher- and lower-breadth movers narrows as distance increases.">
 </p>
-<p align="center"><strong>Figure 4.</strong> Unadjusted means by pre-move distance and breadth of the mover's knowledge portfolio.</p>
+<p align="center"><strong>Figure 3.</strong> Unadjusted means by pre-move distance and breadth of the mover's knowledge portfolio.</p>
 
 ### 4. Scientific outcomes of subsequent papers
 
